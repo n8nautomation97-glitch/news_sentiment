@@ -1,0 +1,238 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <h1 class="mb-4">🇮🇳 India News Sentiment Dashboard</h1>
+
+        <!-- Overall Sentiment Card -->
+        <div class="card mb-4 sentiment-card">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <h5>Overall Sentiment Score</h5>
+                        <div class="sentiment-display">
+                            <span id="sentimentScore" class="display-4">--</span>
+                            <span id="sentimentLabel" class="badge fs-6">Loading...</span>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <p><strong>Total Articles Analyzed:</strong> <span id="articleCount">--</span></p>
+                        <p><strong>Data Source:</strong> NewsData.io</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Legend -->
+        <div class="card mb-4">
+            <div class="card-body">
+                <h5 class="mb-3">Sentiment Legend</h5>
+                <div>
+                    <span class="badge bg-success">Positive</span>
+                    <span class="badge bg-warning text-dark">Neutral</span>
+                    <span class="badge bg-danger">Negative</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- States Grid -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5>Indian States - News Sentiment</h5>
+            </div>
+            <div class="card-body">
+                <div id="statesGrid" class="row">
+                    <div class="col-12 text-center">
+                        <div class="spinner-border" role="status">
+                            <span class="visually-hidden">Loading states...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Latest News -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5>Latest Indian News</h5>
+            </div>
+            <div class="card-body">
+                <div id="latestNews">
+                    <div class="text-center">
+                        <div class="spinner-border" role="status">
+                            <span class="visually-hidden">Loading news...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trending Topics -->
+        <div class="card" id="trending">
+            <div class="card-header">
+                <h5>Trending in India</h5>
+            </div>
+            <div class="card-body">
+                <div id="trendingArticles">
+                    <div class="text-center">
+                        <div class="spinner-border" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+<script>
+    async function loadDashboard() {
+        try {
+            // Load India sentiment
+            const sentimentResponse = await fetch('/api/sentiment/india');
+            const sentimentData = await sentimentResponse.json();
+
+            if (sentimentData.sentiment) {
+                const sentiment = sentimentData.sentiment;
+                document.getElementById('sentimentScore').textContent = sentiment.score.toFixed(3);
+                document.getElementById('sentimentLabel').textContent = sentiment.label.toUpperCase();
+                document.getElementById('sentimentLabel').className =
+                    'badge fs-6 bg-' + getSentimentBadgeClass(sentiment.label);
+                document.getElementById('articleCount').textContent = sentiment.article_count;
+            }
+
+            // Load latest news
+            const newsResponse = await fetch('/api/news/india');
+            const newsData = await newsResponse.json();
+
+            if (newsData.articles) {
+                displayLatestNews(newsData.articles);
+            }
+
+            // Load states
+            const statesResponse = await fetch('/api/states');
+            const statesData = await statesResponse.json();
+            displayStates(statesData);
+
+            // Load trending
+            loadTrendingTopics();
+        } catch (error) {
+            console.error('Error loading dashboard:', error);
+            alert('Error loading sentiment data.');
+        }
+    }
+
+    function displayLatestNews(articles) {
+        const container = document.getElementById('latestNews');
+        container.innerHTML = '';
+
+        articles.slice(0, 5).forEach(article => {
+            const badgeClass = article.sentiment.label === 'positive' ? 'success' :
+                              article.sentiment.label === 'negative' ? 'danger' : 'warning';
+            const date = new Date(article.publishedAt).toLocaleDateString();
+
+            const newsHTML = `
+                <div class="card mb-3 article-card">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <div style="flex: 1;">
+                                <h6 class="card-title">${article.title}</h6>
+                                <small class="text-muted d-block mb-2">
+                                    ${article.source} • ${date}
+                                </small>
+                            </div>
+                            <span class="badge bg-${badgeClass}">${article.sentiment.label}</span>
+                        </div>
+                        <p class="card-text small text-muted">${article.description || 'No description'}</p>
+                        <a href="${article.url}" target="_blank" class="btn btn-sm btn-outline-primary">Read More</a>
+                    </div>
+                </div>
+            `;
+            container.insertAdjacentHTML('beforeend', newsHTML);
+        });
+    }
+
+    function displayStates(states) {
+        const container = document.getElementById('statesGrid');
+        container.innerHTML = '';
+
+        Object.entries(states).forEach(([code, name]) => {
+            const stateCard = `
+                <div class="col-md-4 col-lg-3 mb-3">
+                    <a href="#" onclick="loadStateNews('${name}'); return false;" class="text-decoration-none">
+                        <div class="card state-card h-100">
+                            <div class="card-body text-center">
+                                <h6 class="card-title">${name}</h6>
+                                <small class="text-muted">View news</small>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            `;
+            container.insertAdjacentHTML('beforeend', stateCard);
+        });
+    }
+
+    async function loadStateNews(stateName) {
+        alert('State news for ' + stateName + ' will open soon');
+    }
+
+    async function loadTrendingTopics() {
+        try {
+            const response = await fetch('/api/trending/india');
+            const articles = await response.json();
+
+            const container = document.getElementById('trendingArticles');
+            container.innerHTML = '';
+
+            if (!articles || articles.length === 0) {
+                container.innerHTML = '<p class="text-muted">No trending articles found</p>';
+                return;
+            }
+
+            articles.slice(0, 5).forEach(article => {
+                const badgeClass = article.sentiment.label === 'positive' ? 'success' :
+                                  article.sentiment.label === 'negative' ? 'danger' : 'warning';
+                const date = new Date(article.publishedAt).toLocaleDateString();
+
+                const articleHTML = `
+                    <div class="card mb-3 article-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <div style="flex: 1;">
+                                    <h6 class="card-title">${article.title}</h6>
+                                    <small class="text-muted d-block mb-2">
+                                        ${article.source} • ${date}
+                                    </small>
+                                </div>
+                                <span class="badge bg-${badgeClass}">${article.sentiment.label}</span>
+                            </div>
+                            <p class="card-text small text-muted">${article.description || 'No description'}</p>
+                            <a href="${article.url}" target="_blank" class="btn btn-sm btn-outline-primary">Read More</a>
+                        </div>
+                    </div>
+                `;
+                container.insertAdjacentHTML('beforeend', articleHTML);
+            });
+        } catch (error) {
+            console.error('Error loading trending:', error);
+        }
+    }
+
+    function getSentimentBadgeClass(label) {
+        const classes = {
+            'positive': 'success',
+            'neutral': 'warning',
+            'negative': 'danger'
+        };
+        return classes[label] || 'secondary';
+    }
+
+    // Load on page ready
+    document.addEventListener('DOMContentLoaded', loadDashboard);
+</script>
+{% endblock %}

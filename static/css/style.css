@@ -1,0 +1,155 @@
+:root {
+    --positive-color: #28a745;
+    --neutral-color: #ffc107;
+    --negative-color: #dc3545;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    letter-spacing: 0.5px;
+}
+
+.card {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: none;
+    border-radius: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 2px solid #e9ecef;
+    font-weight: 600;
+    padding: 1rem;
+}
+
+.card-header h5 {
+    margin: 0;
+    color: #333;
+}
+
+#map {
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    background-color: #fff;
+}
+
+.badge {
+    font-size: 0.85rem;
+    padding: 0.4em 0.8em;
+    font-weight: 500;
+}
+
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+    color: #0d6efd;
+}
+
+/* Sentiment colors */
+.sentiment-positive {
+    color: var(--positive-color);
+}
+
+.sentiment-neutral {
+    color: var(--neutral-color);
+}
+
+.sentiment-negative {
+    color: var(--negative-color);
+}
+
+/* Country cards */
+.country-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.country-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.country-flag {
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+/* Articles */
+.article-card {
+    border-left: 4px solid #dee2e6;
+    transition: border-color 0.3s;
+}
+
+.article-card.positive {
+    border-left-color: var(--positive-color);
+}
+
+.article-card.neutral {
+    border-left-color: var(--neutral-color);
+}
+
+.article-card.negative {
+    border-left-color: var(--negative-color);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    #map {
+        height: 300px !important;
+    }
+
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .country-flag {
+        height: 40px;
+    }
+}
+
+/* Plotly customizations */
+.plotly-container {
+    background-color: white;
+    border-radius: 8px;
+}
+
+/* Leaflet popup customizations */
+.leaflet-popup-content {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.leaflet-popup-content-wrapper {
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Loading animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}

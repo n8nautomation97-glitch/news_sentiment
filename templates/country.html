@@ -1,0 +1,183 @@
+{% extends "base.html" %}
+
+{% block title %}{{ country_code }} - Global News Sentiment Visualizer{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <a href="/" class="btn btn-outline-primary mb-3">← Back to Dashboard</a>
+
+        <!-- Country Header -->
+        <div class="card mb-4">
+            <div class="card-body">
+                <div id="countryHeader" class="text-center">
+                    <div class="spinner-border" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Overall Sentiment -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5>Overall Sentiment</h5>
+            </div>
+            <div class="card-body">
+                <div class="row text-center">
+                    <div class="col-md-4">
+                        <h6>Sentiment Score</h6>
+                        <p id="sentimentScore" class="h3">-</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h6>Label</h6>
+                        <p id="sentimentLabel" class="h3">-</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h6>Articles Analyzed</h6>
+                        <p id="articleCount" class="h3">-</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sentiment Distribution -->
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5>Sentiment Distribution</h5>
+            </div>
+            <div class="card-body">
+                <div id="sentimentDistribution"></div>
+            </div>
+        </div>
+
+        <!-- Articles List -->
+        <div class="card">
+            <div class="card-header">
+                <h5>Latest Articles</h5>
+            </div>
+            <div class="card-body">
+                <div id="articlesList">
+                    <div class="text-center">
+                        <div class="spinner-border" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+<script>
+    const countryCode = '{{ country_code }}';
+
+    async function loadCountryDetails() {
+        try {
+            const response = await fetch(`/api/sentiment/country/${countryCode}`);
+            const data = await response.json();
+
+            if (data.error) {
+                document.getElementById('countryHeader').innerHTML = `
+                    <div class="alert alert-danger">Error: ${data.error}</div>
+                `;
+                return;
+            }
+
+            // Display country info
+            const country = data.country;
+            document.getElementById('countryHeader').innerHTML = `
+                <img src="${country.flag}" style="max-width: 100px;" class="mb-3">
+                <h2>${country.name}</h2>
+                <p><strong>Capital:</strong> ${country.capital}</p>
+                <p><strong>Region:</strong> ${country.region}</p>
+                <p><strong>Population:</strong> ${(country.population / 1000000).toFixed(1)}M</p>
+            `;
+
+            // Display sentiment
+            const sentiment = data.sentiment;
+            document.getElementById('sentimentScore').textContent = sentiment.score.toFixed(3);
+            document.getElementById('sentimentLabel').innerHTML = `
+                <span class="badge bg-${getSentimentBadgeClass(sentiment.label)}">
+                    ${sentiment.label.toUpperCase()}
+                </span>
+            `;
+            document.getElementById('articleCount').textContent = sentiment.article_count;
+
+            // Create sentiment distribution pie chart
+            createSentimentDistributionChart(data.articles);
+
+            // Display articles
+            displayArticles(data.articles);
+        } catch (error) {
+            console.error('Error loading country details:', error);
+            document.getElementById('countryHeader').innerHTML = `
+                <div class="alert alert-danger">Error loading country data</div>
+            `;
+        }
+    }
+
+    function getSentimentBadgeClass(label) {
+        const classes = {
+            'positive': 'success',
+            'neutral': 'warning',
+            'negative': 'danger'
+        };
+        return classes[label] || 'secondary';
+    }
+
+    function createSentimentDistributionChart(articles) {
+        const positive = articles.filter(a => a.sentiment.label === 'positive').length;
+        const neutral = articles.filter(a => a.sentiment.label === 'neutral').length;
+        const negative = articles.filter(a => a.sentiment.label === 'negative').length;
+
+        const trace = {
+            labels: ['Positive', 'Neutral', 'Negative'],
+            values: [positive, neutral, negative],
+            type: 'pie',
+            marker: {
+                colors: ['#28a745', '#ffc107', '#dc3545']
+            }
+        };
+
+        Plotly.newPlot('sentimentDistribution', [trace], {height: 400});
+    }
+
+    function displayArticles(articles) {
+        const container = document.getElementById('articlesList');
+        container.innerHTML = '';
+
+        articles.forEach(article => {
+            const badgeClass = getSentimentBadgeClass(article.sentiment.label);
+            const date = new Date(article.publishedAt).toLocaleDateString();
+
+            const articleHTML = `
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <h6 class="card-title">${article.title}</h6>
+                            <span class="badge bg-${badgeClass}">${article.sentiment.label}</span>
+                        </div>
+                        <p class="card-text text-muted">${article.description || 'No description available'}</p>
+                        <small class="text-muted">
+                            <strong>Source:</strong> ${article.source} |
+                            <strong>Date:</strong> ${date} |
+                            <strong>Score:</strong> ${article.sentiment.score.toFixed(3)}
+                        </small>
+                        <br>
+                        <a href="${article.url}" target="_blank" class="btn btn-sm btn-outline-primary mt-2">Read Article</a>
+                    </div>
+                </div>
+            `;
+
+            container.insertAdjacentHTML('beforeend', articleHTML);
+        });
+    }
+
+    // Load on page ready
+    document.addEventListener('DOMContentLoaded', loadCountryDetails);
+</script>
+{% endblock %}

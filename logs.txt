@@ -1,0 +1,409 @@
+{
+  "status": "success",
+  "totalResults": 577069,
+  "results": [
+    {
+      "article_id": "eb6f906cfeb5591435cb45cebd182eb5",
+      "link": "https://ordu.az/az/news/410994/efqanistan-mn-silahli-quvveler-ucun-yeni-herbi-geyim-formasini-teqdim-edib.html",
+      "title": "Əfqanıstan MN silahlı qüvvələr üçün yeni hərbi geyim formasını təqdim edib",
+      "description": "Əfqanıstan İslam Əmirliyinin Milli Müdafiə Nazirliyi bazar ertəsi ölkənin silahlı qüvvələri üçün yeni hərbi geyim formasını rəsmi şəkildə təqdim edib. https://ordu.az/photos/2026/02/1771263190.jpg",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "dünya"
+      ],
+      "creator": [
+        "asif cəfərov"
+      ],
+      "language": "azerbaijani",
+      "country": [
+        "azerbaijan"
+      ],
+      "category": [
+        "top",
+        "lifestyle"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-02-16 17:31:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-02-16 17:45:16",
+      "image_url": "https://ordu.az/photos/2026/02/1771263190.jpg",
+      "video_url": null,
+      "source_id": "ordu_az",
+      "source_name": "Ordu Xəbərləri",
+      "source_priority": 586923,
+      "source_url": "https://ordu.az",
+      "source_icon": "https://n.bytvi.com/ordu_az.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "4803c17fe11c38d3488bd29c7e3ca3fa",
+      "link": "https://istoe.com.br/rivais-de-lula-ameacam-acao-no-tse-apos-desfile-na-sapucai",
+      "title": "Rivais de Lula ameaçam ação no TSE após desfile na Sapucaí",
+      "description": "Flávio Bolsonaro e Partido Novo reclamam de propaganda eleitoral antecipada. TSE negou liminar para barrar a escola de samba.A homenagem a Luiz Inácio Lula da Silva no Carnaval do Rio de Janeiro em ano eleitoral foi contestada por adversários do presidente. A meses de concorrer ao quarto mandato, o petista foi tema da escola de [...]",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "notícias"
+      ],
+      "creator": [
+        "istoé news"
+      ],
+      "language": "portuguese",
+      "country": [
+        "brazil"
+      ],
+      "category": [
+        "top",
+        "lifestyle"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-02-16 17:31:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-02-16 17:42:10",
+      "image_url": "https://istoe.com.br/wp-content/uploads/2026/02/75991947_303.jpg?ims=412x232%2Ffilters%3Aquality%2885%29",
+      "video_url": null,
+      "source_id": "istoe",
+      "source_name": "Istoé Independente",
+      "source_priority": 239209,
+      "source_url": "https://istoe.com.br",
+      "source_icon": "https://n.bytvi.com/istoe.jpg",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "fd9175bec7559749511a52cda5c05024",
+      "link": "https://kuwaittimes.com/article/39922/lifestyle/art-fashion/market-slump-pushes-galleries-to-the-gulf/",
+      "title": "Market slump pushes galleries to the Gulf",
+      "description": "With global sales mired in a slump, art dealers have turned to buyers in the oil-rich Gulf, where culture sector spending is on the rise. Art Basel, which runs elite fairs in Miami...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "آخر الاخبار"
+      ],
+      "creator": [
+        "kuwaittimes"
+      ],
+      "language": "english",
+      "country": [
+        "kuwait"
+      ],
+      "category": [
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-02-16 17:31:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-02-16 17:43:09",
+      "image_url": "https://kuwaittimes.com/kuwaittimes/uploads/images/2026/02/16/360544.jpg",
+      "video_url": null,
+      "source_id": "kuwaittimes",
+      "source_name": "Kuwait Times",
+      "source_priority": 295375,
+      "source_url": "https://www.kuwaittimes.com",
+      "source_icon": "https://n.bytvi.com/kuwaittimes.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "4ed2e386955bdac6d5334be10d0b4972",
+      "link": "https://cinema.vikatan.com/kollywood/no-actors-come-to-this-house-to-see-my-father-actor-vinushakravarthis-daughter-breaking",
+      "title": "\"என் அப்பாவை பார்க்க இந்த வீட்டுக்கு நடிகர்கள் யாருமே வரலைனு\" - Actor வினுசக்ரவர்த்தி மகள் Breaking",
+      "description": "\"என் அப்பாவை பார்க்க இந்த வீட்டுக்கு நடிகர்கள் யாருமே வரலைனு\"🙄🫢- Actor வினுசக்ரவர்த்தி மகள் Breaking",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "kollywood"
+      ],
+      "creator": [
+        "மு.இந்துமதி"
+      ],
+      "language": "tamil",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-02-16 17:31:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-02-16 17:39:47",
+      "image_url": "https://gumlet.vikatan.com/vikatan/2026-02-16/lqhs4i6q/WhatsApp-Image-2026-02-16-at-6.30.38-PM.jpeg",
+      "video_url": null,
+      "source_id": "vikatan",
+      "source_name": "Vikatan",
+      "source_priority": 119862,
+      "source_url": "https://www.vikatan.com",
+      "source_icon": "https://n.bytvi.com/vikatan.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "85a67ee5be3c67bf5b2d8636eefd9dda",
+      "link": "https://www.globenewswire.com/fr/news-release/2026/02/16/3238857/32716/en/FFIV-FINAL-DEADLINE-ALERT-Hagens-Berman-Alerts-F5-FFIV-Investors-to-Feb-17th-Deadline-in-Securities-Class-Action-Over-Alleged-Long-Term-Undetected-Hack-and-Nation-State-Infiltratio.html",
+      "title": "FFIV FINAL DEADLINE ALERT: Hagens Berman Alerts F5 (FFIV) Investors to Feb. 17th Deadline in Securities Class Action Over Alleged Long-Term Undetected Hack and Nation State Infiltration",
+      "description": "Investors who lost money in FFIV after its stock plunged due to allegedly misleading financial statements are urged to contact Hagens Berman.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "class-action lawsuit",
+        "ffiv class action",
+        "hagens berman",
+        "f5",
+        "securities fraud",
+        "class action",
+        "hagens berman sobol shapiro llp",
+        "investor fraud",
+        "stock drop",
+        "nasdaq: ffiv"
+      ],
+      "creator": [
+        "hagens berman sobol shapiro llp"
+      ],
+      "language": "english",
+      "country": [
+        "france"
+      ],
+      "category": [
+        "business",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-02-16 17:31:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-02-16 18:02:05",
+      "image_url": null,
+      "video_url": null,
+      "source_id": "globenewswire_fr",
+      "source_name": "Globenewswire_fr",
+      "source_priority": 2022,
+      "source_url": "https://www.globenewswire.com",
+      "source_icon": "https://n.bytvi.com/globenewswire_fr.jpg",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": true
+    },
+    {
+      "article_id": "4930df6bda17d491ae0ff045566d02f2",
+      "link": "https://www.cinemablend.com/streaming-news/new-on-netflix-hulu-and-more-6-streaming-shows-and-movies-to-watch-this-week-february-16-22",
+      "title": "New On Netflix, Hulu And More: 6 Streaming Shows And Movies To Watch This Week (February 16 -22)",
+      "description": "Go back to the very beginning of Keeping up with the Kardashians, and so much more, on streaming this week.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "streaming news"
+      ],
+      "creator": [
+        "dirk libbey"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "entertainment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-02-16 17:31:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-02-16 18:00:56",
+      "image_url": "https://cdn.mos.cms.futurecdn.net/WSQsYzaRTFPG8ukEkaSmFZ-1280-80.png",
+      "video_url": null,
+      "source_id": "cinemablend",
+      "source_name": "Cinemablend",
+      "source_priority": 967,
+      "source_url": "https://www.cinemablend.com",
+      "source_icon": "https://n.bytvi.com/cinemablend.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "e361f4383a0c6386e8f6162a950981f1",
+      "link": "https://www.stern.de/reise/sanierung-der-bahnstrecke-hamburg-berlin-verzoegert-sich-37142506.html",
+      "title": "Bahn im Bau-Stress: Sanierung der Strecke Hamburg–Berlin verzögert sich auf unbestimmte Zeit",
+      "description": "Die Sanierung der Bahnstrecke zwischen Hamburg und Berlin verzögert sich erneut. Eisige Bedingungen machen den Kabeltiefbau schwer. Pendler benötigen noch mehr Geduld.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "deutsche bahn",
+        "hamburg",
+        "bahnstrecke",
+        "berlin",
+        "db",
+        "sanierung"
+      ],
+      "creator": null,
+      "language": "german",
+      "country": [
+        "germany"
+      ],
+      "category": [
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-02-16 17:31:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-02-16 17:41:27",
+      "image_url": "https://image.stern.de/37142508/t/6U/v2/w1440/r1.7778/-/bahn-hamburg-berlin.jpg",
+      "video_url": null,
+      "source_id": "stern",
+      "source_name": "Stern",
+      "source_priority": 209388,
+      "source_url": "https://www.stern.de",
+      "source_icon": "https://n.bytvi.com/stern.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "3512af1b9eff3e3b15feebdfd6f13905",
+      "link": "https://morungexpress.com/fed-up-nagas-urge-centre-to-implement-signed-agreements",
+      "title": "‘Fed-Up Nagas’ urge centre to implement signed agreements",
+      "description": "Plans to hold mass youth rally post-examsDimapur, February 16 (MExN): A new ‘collective movement of concerned Naga youths’ - the ‘Fed-Up Nagas’ has called upon the Government of India to implement the agreements already signed with the Naga people.The movement, which describes itself as a peaceful and democratic initiative, arises from a shared conviction that addressing social evils within Naga society is intrinsically linked to bringing a just and honourable conclusion to the long-standing Naga political issue, which it maintains “stands concluded in principle.”In a statement, The Fed-Up Nagas appealed to the Government of India to “act with sincerity and responsibility, and to refrain from divisive approaches that foster misunderstanding and discord among the Nagas.” It cautioned that continued delay weakens collective strength and accelerates disintegration.The Fed-Up Nagas functions as a collective movement guided by a core group of like-minded youths without hierarchy, titles, or official positions, the statement added. It emphasised that any concerned Naga youth can be part of this core and contribute meaningfully to the movement. The body claimed to represent “Naga youths as a whole,” without tribal, organisational or political affiliation, with participants standing solely as individuals united by shared concern.In view of the ongoing HSLC and HSSLC examinations, the movement stated it will continue with awareness and mobilisation campaigns in a responsible manner until the examinations. Immediately thereafter, it plans to organise a “mass youth rally” and submit memorandums and representations to relevant authorities as peaceful and democratic demands for a timely and honourable resolution.The collective has also requested prayer support from all churches and the general Naga public, seeking divine guidance, wisdom, and unity in the pursuit of permanent peace.The Fed-Up Nagas reiterated its commitment to non-violence, unity and constructive engagement, seeking solidarity from all sections of society who believe in truth, justice, and the collective future of the Naga people.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "morung.ad@gmail.com (morungexpress.com)"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "politics",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-02-16 17:31:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-02-16 17:43:36",
+      "image_url": "https://morungexpress.com/uploads/2026/01/74533606_1768049903_morung_logo-2026.webp",
+      "video_url": null,
+      "source_id": "morungexpress",
+      "source_name": "Morungexpress",
+      "source_priority": 360062,
+      "source_url": "https://morungexpress.com",
+      "source_icon": "https://n.bytvi.com/morungexpress.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "7d5b9f5fa5fce5b46c2b26a3ad3f0e60",
+      "link": "https://www.sports.kz/news/glavnyiy-trener-aktobe-obyyasnil-razgrom-ot-kluba-iz-rossii",
+      "title": "Главный тренер «Актобе» объяснил разгром от клуба из России",
+      "description": "Наставник «Актобе» Николай Костов подвёл итоги контрольного матча против «Уфы» (1:4) и объяснил причину разгромного поражения, передаёт Sports.kz со ссылкой на пресс-службу клуба.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "из",
+        "россии",
+        "актобе",
+        "разгром",
+        "футбол",
+        "объяснил",
+        "от",
+        "клуба",
+        "главный",
+        "тренер"
+      ],
+      "creator": null,
+      "language": "russian",
+      "country": [
+        "russia"
+      ],
+      "category": [
+        "top",
+        "lifestyle"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-02-16 17:31:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-02-16 17:50:04",
+      "image_url": "https://www.sports.kz/upload/2026-02/6993548d0edd5.jpg",
+      "video_url": null,
+      "source_id": "sportskz",
+      "source_name": "Sports.kz",
+      "source_priority": 1923866,
+      "source_url": "https://www.sports.kz",
+      "source_icon": "https://n.bytvi.com/sportskz.jpg",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "47061cad4b909a865f7e54ab28c9a7c8",
+      "link": "https://tech.everyeye.it/notizie/mistero-666-66-dollari-perche-apple-prezzo-inquietante-860003.html",
+      "title": "Il mistero dei 666,66 dollari: perché il primo Apple I aveva un prezzo così inquietante?",
+      "description": "Prima di essere al centro di una popolare canzone degli Iron Maiden, 666 è stato anche l'insolito prezzo del primissimo Mac della storia.Tra tutte le curiosità che circondano la nascita di Apple, ce n’è una che continua a far sorridere (e discutere) ancora oggi. O ad inquietare, a seconda di a chi lo chiedi. Nel 1976 il primo computer dell’azienda, l’Apple I, venne messo in vendita a 666,66 dollari. Una cifra che, a prima vista, sembra uscita da una leggenda urbana. Eppure non è una bufala: le cose sono andate proprio così.Prosegui la lettura",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "apple"
+      ],
+      "creator": [
+        "umberto stentella"
+      ],
+      "language": "italian",
+      "country": [
+        "italy"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-02-16 17:31:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-02-16 17:34:46",
+      "image_url": "https://images.everyeye.it/img-notizie/il-mistero-666-66-dollari-perche-apple-prezzo-inquietante-v3-860003-800x600.webp",
+      "video_url": null,
+      "source_id": "everyeye",
+      "source_name": "Everyeye",
+      "source_priority": 16211,
+      "source_url": "https://tech.everyeye.it",
+      "source_icon": "https://n.bytvi.com/everyeye.png",
+      "sentiment": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "sentiment_stats": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_tag": "ONLY AVAILABLE IN PROFESSIONAL AND CORPORATE PLANS",
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1771263060911928272"
+}
